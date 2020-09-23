@@ -1,4 +1,46 @@
 # What did we talk about on 9/23?
+EDA Connections - Use cases across higher ed and beyond
+
+## Funding Models
+* Scholarships as funding programs 
+* Uncommon use case: apply, state your need, give scholarship as **discount code** instead of --compile and track
+* How is tuition tracked? Often done within Banner/SIS.
+* Are you trying to bring over the scholarship info for a 360 view, or is SF the system of record?
+* Where does the advancement team live? 
+  * Fund scholarship might need to be tracked outside of the existing system of record.
+
+### Many different funding models, but what's the initial intake of an application through the disbursement?
+The data model for Foundation Connect requires that a scholarship/fellowship usually going to a person. Could it be an org?
+Is there enough of a tie to funding program if we're using funding requests? Seems like it. What do we need to do to address intake options?
+- We could make recommendations about how to use the Applying Contact, Applying Org, Applying Employee and then how to add roles to it.
+- Contact Role on Funding Request has a lookup to Contact
+- We're agnostic about who can request funding (org, user, person)
+
+### Who is donating to a fund, and then who is receiving the money?
+- Allocating but not fully committing the money as a recruitment tactic -- funding requests might be in a prospecting sort of stage
+- Some schools say that you'll get money because of particular qualities. There may be a disbursement anyway. EDA does have an application object. Does that feed a funding request? It's not an applicant-driven request, but it still will mean you have money off. (Could be a flow template)
+- Applicant to accepted to enrolled - what's available?
+- As an admissions person, how would I grab the eligible scholarships?
+- Can't give away 5 million more dollars than I have. Projected acceptance rate. Would I as an admissions person want to know how much was offered? Yes.
+- How does OFM play with EASY?
+- Verify the amount of money that the family can contribute - it goes into the offer. There's a fair amount of projection.
+- Once you know what your charges are, you can get the aid package (which is the big bucket funding request)
+- Funding package has several funding requests
+- EDA: lookup to application or program term object in lieu of the funding package
+- GAU Expenditure could be another place where the package is put together...
+- Case management aid package - financial assistance across a range of programs
+- Needs and qualifications
+- "Package Manager"
+- Financial aid was x from student, y from parents, and z from scholarship
+- Museum show: grant is an opportunity that flows into a GAU, which then is the source for a funding program.
+  - when folks don't have a gau, they could theoretically use a funding program instead of a gau.
+Financial aid is one of the more complex situations in higher ed--it's in the roadmap for **future**
+
+### What Happens Next?
+We need some sort of "inflow" record. It may be a number, or it may be giving/gau. This would be a generic sales cloud connector for Opportunity, assuming that the money is in Opp. We're not sure that opps are always there for education...
+
+**fork in the road** - do we do a master-detail on opp, or leave it open?
+Because we have metadeploy, we could do more of a choose your own adventure. Ask during metadeploy if they're in npsp and want expenditures, and yes/no are you using opportunities/allocations. Metadeploy installer would do the dirty work of making a sales cloud connector. Opp field would be available unpackaged metadata installed directly by metadeploy.
 
 
 # What did we talk about on 9/24?
