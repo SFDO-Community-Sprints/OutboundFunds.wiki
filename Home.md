@@ -21,4 +21,4 @@
 - we don't link from GAU Expenditure back to Funding Program
 
 # Reporting Workbook
-Currently tracking in https://github.com/SFDO-Community-Sprints/OutboundFunds/issues/6
+Currently tracking in #6
