@@ -27,4 +27,4 @@ Who is donating to a fund, and then who is receiving the money?
 - Once you know what your charges are, you can get the aid package (which is the big bucket funding request)
 - Funding package has several funding requests
 - EDA: lookup to application or program term object in lieu of the funding package
-- 
+- GAU Expenditure could be another place where the package is put together...
