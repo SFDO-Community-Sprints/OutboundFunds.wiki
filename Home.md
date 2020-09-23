@@ -30,6 +30,7 @@ Who is donating to a fund, and then who is receiving the money?
 - GAU Expenditure could be another place where the package is put together...
 - Case management aid package - financial assistance across a range of programs
 - Needs and qualifications
-
-"Package Manager"
-Financial aid was x from student, y from parents, and z from scholarship
+- "Package Manager"
+- Financial aid was x from student, y from parents, and z from scholarship
+- Museum show: grant is an opportunity that flows into a GAU, which then is the source for a funding program.
+  - when folks don't have a gau, they could theoretically use a funding program instead of a gau.
