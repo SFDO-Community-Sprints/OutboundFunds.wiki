@@ -44,9 +44,14 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 
 Here's the first version--MVP assumptions for a GAU replacement object
 - Sales Cloud with Opportunities as primary inbound money object
-  - we'll plan to create an opp lookup as an unpackaged metadata element deployed by MetaDeploy (lookup partially so that it's not a problem later)
-  - want to create a scalable solution for orgs that use a different inbound money object (FUTURE)
+ - want to create a scalable solution for orgs that use a different inbound money object (FUTURE)
   - **we will avoid creating master-details**
-
 - No replacement GAU object already in place
-- Whatever we do, installing the package would let you rewire so it's a template - unmanaged custom object that they created as a gau replacement
+- You need to know how much money you have to give out before you start disbursements
+- It's not a one-to-one (Bob gave a scholarship to Sally). We need to be tracking the path from Donor --> Funding Pool(s) --> Funding Recipient
+- This object would **only** be about connecting an opportunity to a funding program for MVP
+
+Design Planning
+ - we'll plan to create an opp lookup lookup partially so that it's not a problem later
+ - Whatever we do, installing the package would let you rewire so it's a template - unmanaged custom object that they created as a gau replacement
+ - scalable option eventually might be a set of default/assumed GAU allocations based on funding programs
