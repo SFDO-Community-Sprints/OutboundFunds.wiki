@@ -34,3 +34,5 @@ Who is donating to a fund, and then who is receiving the money?
 - Financial aid was x from student, y from parents, and z from scholarship
 - Museum show: grant is an opportunity that flows into a GAU, which then is the source for a funding program.
   - when folks don't have a gau, they could theoretically use a funding program instead of a gau.
+
+Financial aid is one of the more complex situations in higher ed--it's in the roadmap for **future**
