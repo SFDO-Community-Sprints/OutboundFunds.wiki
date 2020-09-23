@@ -40,3 +40,7 @@ Financial aid is one of the more complex situations in higher ed--it's in the ro
 We need some sort of "inflow" record. It may be a number, or it may be giving/gau. This would be a generic sales cloud connector for Opportunity, assuming that the money is in Opp. We're not sure that opps are always there for education...
 
 **fork in the road** - do we do a master-detail on opp, or leave it open?
+Because we have metadeploy, we could do more of a choose your own adventure. Ask during metadeploy if they're in npsp and want expenditures, and yes/no are you using opportunities/allocations. Metadeploy installer would do the dirty work of making a sales cloud connector. Opp field would be available unpackaged metadata installed directly by metadeploy.
+
+Here's the first version--MVP assumptions
+- 
