@@ -15,3 +15,12 @@ Is there enough of a tie to funding program if we're using funding requests? See
 - We could make recommendations about how to use the Applying Contact, Applying Org, Applying Employee and then how to add roles to it.
 - Contact Role on Funding Request has a lookup to Contact
 - We're agnostic about who can request funding (org, user, person)
+
+Who is donating to a fund, and then who is receiving the money?
+- Allocating but not fully committing the money as a recruitment tactic -- funding requests might be in a prospecting sort of stage
+- Some schools say that you'll get money because of particular qualities. There may be a disbursement anyway. EDA does have an application object. Does that feed a funding request? It's not an applicant-driven request, but it still will mean you have money off. (Could be a flow template)
+- Applicant to accepted to enrolled - what's available?
+- As an admissions person, how would I grab the eligible scholarships?
+- Can't give away 5 million more dollars than I have. Projected acceptance rate. Would I as an admissions person want to know how much was offered? Yes.
+- How does OFM play with EASY?
+- 
