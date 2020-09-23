@@ -28,3 +28,8 @@ Who is donating to a fund, and then who is receiving the money?
 - Funding package has several funding requests
 - EDA: lookup to application or program term object in lieu of the funding package
 - GAU Expenditure could be another place where the package is put together...
+- Case management aid package - financial assistance across a range of programs
+- Needs and qualifications
+
+"Package Manager"
+Financial aid was x from student, y from parents, and z from scholarship
