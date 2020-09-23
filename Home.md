@@ -13,3 +13,5 @@ Many different funding models, but what's the initial intake of an application t
 The data model for Foundation Connect requires that a scholarship/fellowship usually going to a person. Could it be an org?
 Is there enough of a tie to funding program if we're using funding requests? Seems like it. What do we need to do to address intake options?
 - We could make recommendations about how to use the Applying Contact, Applying Org, Applying Employee and then how to add roles to it.
+- Contact Role on Funding Request has a lookup to Contact
+- We're agnostic about who can request funding (org, user, person)
