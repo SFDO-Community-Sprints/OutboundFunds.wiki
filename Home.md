@@ -38,3 +38,5 @@ Who is donating to a fund, and then who is receiving the money?
 Financial aid is one of the more complex situations in higher ed--it's in the roadmap for **future**
 
 We need some sort of "inflow" record. It may be a number, or it may be giving/gau. This would be a generic sales cloud connector for Opportunity, assuming that the money is in Opp. We're not sure that opps are always there for education...
+
+**fork in the road** - do we do a master-detail on opp, or leave it open?
