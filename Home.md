@@ -23,4 +23,8 @@ Who is donating to a fund, and then who is receiving the money?
 - As an admissions person, how would I grab the eligible scholarships?
 - Can't give away 5 million more dollars than I have. Projected acceptance rate. Would I as an admissions person want to know how much was offered? Yes.
 - How does OFM play with EASY?
+- Verify the amount of money that the family can contribute - it goes into the offer. There's a fair amount of projection.
+- Once you know what your charges are, you can get the aid package (which is the big bucket funding request)
+- Funding package has several funding requests
+- EDA: lookup to application or program term object in lieu of the funding package
 - 
