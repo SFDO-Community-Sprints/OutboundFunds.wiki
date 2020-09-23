@@ -42,5 +42,11 @@ We need some sort of "inflow" record. It may be a number, or it may be giving/ga
 **fork in the road** - do we do a master-detail on opp, or leave it open?
 Because we have metadeploy, we could do more of a choose your own adventure. Ask during metadeploy if they're in npsp and want expenditures, and yes/no are you using opportunities/allocations. Metadeploy installer would do the dirty work of making a sales cloud connector. Opp field would be available unpackaged metadata installed directly by metadeploy.
 
-Here's the first version--MVP assumptions
-- 
+Here's the first version--MVP assumptions for a GAU replacement object
+- Sales Cloud with Opportunities as primary inbound money object
+  - we'll plan to create an opp lookup as an unpackaged metadata element deployed by MetaDeploy (lookup partially so that it's not a problem later)
+  - want to create a scalable solution for orgs that use a different inbound money object (FUTURE)
+  - **we will avoid creating master-details**
+
+- No replacement GAU object already in place
+- Whatever we do, installing the package would let you rewire so it's a template - unmanaged custom object that they created as a gau replacement
