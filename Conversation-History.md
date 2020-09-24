@@ -44,7 +44,7 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 
 
 # What did we talk about on 9/24?
-## Review ERD w/in Nick's repo
+## Review Prototype and ERD w/in Nick's repo
 - Bill Gates has $1m to give for scholarships for people who love computers
   - Fund = Gates Scholarships
   - Fund Allocation = junction between opp and fund
@@ -52,9 +52,20 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
   - 2 Fund Allocations: $50k to the California Fund and $50k to the Farmers Fund
 - Community Foundation: "fiscal sponsor" for a disbursement (was just a lookup)
 - How do we connect a funding program to a fund or should we?
- 
-This connects to funding programs:
-- Higher Ed example: 2020 Fall Term
+
+## Report Ideas for the new objects
+- Total Allocations by Fund (add as a report chart on the Fund Record page)
+- Total Expenditures by Fund (add as a report chart on the Fund Record page)
+- Fund report - What has come in and what has been spent this year
+- Fund spending over time
+
+## Should we connect the Fund/GAU and the Funding Program?
+- Connection between the fund and the funding program; in the past we have had this discussion and then decided that we don't need it.
+- We need to revisit the historical notes to see why the team had decided not to create this connection.
+- this would address the budget side of things
+- it would have to be a many-to-many junction object
+- most likely we will add it to both the NPSP extension and then Fund extension packages
+
 
 ## General Conversations
 - Bill Gates gives $100k. Do we care about that $100k in particular all the way out to the student level?
@@ -90,15 +101,4 @@ This connects to funding programs:
 - **How do we link funding program and fund?**
   - Junction object, we think - and we could do the same thing with GAU.
 
-## Afternoon Discussion Items
-- Connection between the fund and the funding program; in the past we have had this discussion and then decided that we don't need it.
-- We need to revisit the historical notes to see why the team had decided not to create this connection.
-- this would address the budget side of things
-- it would have to be a many-to-many junction object
-- most likely we will add it to both the NPSP extension and then Fund extension packages
 
-## Report Ideas for the new objects
-- Total Allocations by Fund (add as a report chart on the Fund Record page)
-- Total Expenditures by Fund (add as a report chart on the Fund Record page)
-- Fund report - What has come in and what has been spent this year
-- Fund spending over time
