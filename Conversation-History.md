@@ -51,6 +51,7 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 - Bob Smith has $100k to give, $50k to Californians and $50k to farmers
   - 2 Fund Allocations: $50k to the California Fund and $50k to the Farmers Fund
 - Community Foundation: "fiscal sponsor" for a disbursement (was just a lookup)
+- How do we connect a funding program to a fund or should we?
  
 This connects to funding programs:
 - Higher Ed example: 2020 Fall Term
@@ -89,3 +90,9 @@ This connects to funding programs:
 - **How do we link funding program and fund?**
   - Junction object, we think - and we could do the same thing with GAU.
 
+## Afternoon Discussion Items
+- Connection between the fund and the funding program; in the past we have had this discussion and then decided that we don't need it.
+- We need to revisit the historical notes to see why the team had decided not to create this connection.
+- this would address the budget side of things
+- it would have to be a many-to-many junction object
+- most likely we will add it to both the NPSP extension and then Fund extension packages
