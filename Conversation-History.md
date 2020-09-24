@@ -61,10 +61,11 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 
 ## Should we connect the Fund/GAU and the Funding Program?
 - Connection between the fund and the funding program; in the past we have had this discussion and then decided that we don't need it.
-- historical notes on why we decided against it in the past: https://docs.google.com/document/d/1DOAKViWKydJ_ko2ewp9hUvcdxsKcj-AcM3SbEyDJplA/edit
 - this would address the budget side of things
 - it would have to be a many-to-many junction object
 - most likely we will add it to both the NPSP extension and then Fund extension packages
+- historical notes on why we decided against it in the past: https://docs.google.com/document/d/1DOAKViWKydJ_ko2ewp9hUvcdxsKcj-AcM3SbEyDJplA/edit
+   - This historical notes may have been talking about another use case because they discussed connecting Funding Program to GAU Allocation.
 - 
 
 
