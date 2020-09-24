@@ -1,6 +1,6 @@
 # GAU Replacement Object
 ## Work for 9/24
-- Start with a Jamboard to collaboratively design/review an ERD
+- Design/review an ERD (@Farah working)
 - Report charts for total expenditure and total allocation
 
 ## MVP Assumptions
