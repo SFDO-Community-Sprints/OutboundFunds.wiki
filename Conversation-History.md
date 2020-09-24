@@ -44,3 +44,28 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 
 
 # What did we talk about on 9/24?
+## Review ERD w/in Nick's repo
+- Bill Gates has $1m to give for scholarships for people who love computers
+  - Fund = Gates Scholarships
+  - Fund Allocation = junction between opp and fund
+- Bob Smith has $100k to give, $50k to Californians and $50k to farmers
+  - 2 Fund Allocations: $50k to the California Fund and $50k to the Farmers Fund
+- Community Foundation: "fiscal sponsor" for a disbursement (was just a lookup)
+ 
+This connects to funding programs:
+- Higher Ed example: 2020 Fall Term
+
+## General Conversations
+- Bill Gates gives $100k. Do we care about that $100k in particular all the way out to the student level?
+  - **No. Typically things get pooled, or else it's a named fund where you're spending the endowment/interest. You run into FERPA if you have a direct connection, because Advancement technically shouldn't know that Sally needs a particular amount to attend.**
+- Many opps feed in, and many go out.
+- How are we measuring the impact and traceability? It's probably not at the micro level.
+- How do thank you notes apply? For special endowed scholarships, we present the student with the opportunity to send a TY. From the student to the stewardship office to the donor. Advancement knows that the student got a scholarship from a named fund but not how much money.
+
+- Fund doesn't connect to the funding program to ensure traceability of amount
+- Ability to see the drawdown is important. What's the available balance?
+- The reason there isn't a permanent connection is because it's a separate package. There's a field that holds the amount available, but it's manually populated.
+- Some sort of disbursement model would be useful. It would be useful to be able to deplete the fund.
+- We have the plumbing to enter amounts that fill up buckets of funds and disburse them, but there's another part: how do we fill up the buckets based on dollars raised or budget?
+
+
