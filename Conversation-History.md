@@ -69,3 +69,9 @@ This connects to funding programs:
 - We have the plumbing to enter amounts that fill up buckets of funds and disburse them, but there's another part: how do we fill up the buckets based on dollars raised or budget? Logged as Issue #8.
 - We're not doing the plumbing that fills up the buckets the same way that the goal is just a number on campaigns.
 
+- Customizable rollups - how much is allocated, how much is spent. Are we able to include customizable rollups in this package? 
+- What are the necessary fields? If you have to do math each time, is the fund useful?
+- Lightning report charts of amount allocated and amount spent. No code, but still shows the result.
+- Maybe one overall expenditure field and one allocation field?
+- **We're assuming that they don't currently have a way to pool opps, and that they want to put together funds and then programs.**
+  - If people aren't using NPSP or EDA, then we're assuming that they don't have an existing gau replacement "fund" object
