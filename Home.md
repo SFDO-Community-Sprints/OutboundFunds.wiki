@@ -25,5 +25,11 @@
   - funding program right now is for applications, dollars to spend, etc.
 - we don't link from GAU Expenditure back to Funding Program
 
+## Afternoon Discussions
+- Connection between the fund and the funding program; in the past we have had this discussion and then decided that we don't need it.
+- We need to revisit the historical notes to see why the team had decided not to create this connection.
+- this would address the budget side of things
+- it would have to be a many-to-many junction object
+
 # Reporting Workbook
 Currently tracking in [Issue #6](https://github.com/SFDO-Community-Sprints/OutboundFunds/issues/6)
