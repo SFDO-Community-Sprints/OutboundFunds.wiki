@@ -64,12 +64,13 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 - In the past we have had this discussion and then decided that we don't need it.
    - historical notes on why we decided against it in the past: https://docs.google.com/document/d/1DOAKViWKydJ_ko2ewp9hUvcdxsKcj-AcM3SbEyDJplA/edit
    - these notes may have been talking about another use case because they discussed connecting Funding Program to GAU Allocation.
-- most likely we will add it to both the NPSP extension and then Fund extension packages
 - Yes we do want to connect GAU/Fund to Funding Program.
 - Create a Funding Program Budget or Funding Plan object that connects the GAU/Fund to Funding Program
    - one GAU/Fund can give Funding Program Budget or Funding Plan to multiple Funding Programs.
    - multiple GAU/Funds can give Funding Program Budget or Funding Plan to the same Funding Program
 - If a Funding Program has Funding Plans, then the Total Program Amount should be programmatically calculated to rollup the Funding Plan amounts.
+- most likely we will add it to both the NPSP extension and then Fund extension packages (object can live in the core, the lookup will be in each package)
+- Another item to consider, is how do we connect the planned amounts to the actual available amount from the GAU. Not sure if this is needed or not.
 
 
 ## General Conversations
