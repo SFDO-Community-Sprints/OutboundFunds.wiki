@@ -1,6 +1,6 @@
 # GAU Replacement Object
 ## Work for 9/24
-- Design/review an ERD (@Farah working)
+- Design/review an ERD: https://user-images.githubusercontent.com/45673708/94176033-1f5fb100-fe5d-11ea-9ca4-4fc87331f861.jpg
 - Report charts for total expenditure and total allocation
 
 ## MVP Assumptions
