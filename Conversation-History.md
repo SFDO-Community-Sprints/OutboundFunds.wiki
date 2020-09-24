@@ -66,6 +66,6 @@ This connects to funding programs:
 - Ability to see the drawdown is important. What's the available balance?
 - The reason there isn't a permanent connection is because it's a separate package. There's a field that holds the amount available, but it's manually populated.
 - Some sort of disbursement model would be useful. It would be useful to be able to deplete the fund.
-- We have the plumbing to enter amounts that fill up buckets of funds and disburse them, but there's another part: how do we fill up the buckets based on dollars raised or budget?
+- We have the plumbing to enter amounts that fill up buckets of funds and disburse them, but there's another part: how do we fill up the buckets based on dollars raised or budget? Logged as Issue #8.
 
 
