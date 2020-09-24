@@ -1,7 +1,7 @@
 # GAU Replacement Object
 ## Work for 9/24
 - Start with a Jamboard to collaboratively design/review an ERD
-- Consider spinning up a scratch org to make it happen
+- Report charts for total expenditure and total allocation
 
 ## MVP Assumptions
 - Sales Cloud with Opportunities as primary inbound money object
