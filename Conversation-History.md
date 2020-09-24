@@ -75,3 +75,4 @@ This connects to funding programs:
 - Maybe one overall expenditure field and one allocation field?
 - **We're assuming that they don't currently have a way to pool opps, and that they want to put together funds and then programs.**
   - If people aren't using NPSP or EDA, then we're assuming that they don't have an existing gau replacement "fund" object
+- We're creating a lookup, not Master-Detail, so that they take or leave the allocation part.
