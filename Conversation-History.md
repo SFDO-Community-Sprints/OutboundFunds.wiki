@@ -96,3 +96,9 @@ This connects to funding programs:
 - this would address the budget side of things
 - it would have to be a many-to-many junction object
 - most likely we will add it to both the NPSP extension and then Fund extension packages
+
+## Report Ideas for the new objects
+- Total Allocations by Fund (add as a report chart on the Fund Record page)
+- Total Expenditures by Fund (add as a report chart on the Fund Record page)
+- Fund report - What has come in and what has been spent this year
+- Fund spending over time
