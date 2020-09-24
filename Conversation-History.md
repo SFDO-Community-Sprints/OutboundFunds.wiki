@@ -68,6 +68,7 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 - Create a Funding Program Budget or Funding Plan object that connects the GAU/Fund to Funding Program
    - one GAU/Fund can give Funding Program Budget or Funding Plan to multiple Funding Programs.
    - multiple GAU/Funds can give Funding Program Budget or Funding Plan to the same Funding Program
+- If a Funding Program has Funding Plans, then the Total Program Amount should be programmatically calculated to rollup the Funding Plan amounts.
 
 
 ## General Conversations
