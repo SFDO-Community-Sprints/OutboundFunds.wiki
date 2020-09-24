@@ -66,7 +66,9 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 - most likely we will add it to both the NPSP extension and then Fund extension packages
 - historical notes on why we decided against it in the past: https://docs.google.com/document/d/1DOAKViWKydJ_ko2ewp9hUvcdxsKcj-AcM3SbEyDJplA/edit
    - This historical notes may have been talking about another use case because they discussed connecting Funding Program to GAU Allocation.
-- 
+- Perhaps, we need a Program Allocation object that connects the GAU/Fund to Funding Program
+   - one GAU/Fund can give program allocations to multiple funding program.
+   - multiple GAU/Funds can give program allocations to one funding program
 
 
 ## General Conversations
