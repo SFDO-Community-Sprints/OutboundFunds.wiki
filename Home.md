@@ -25,6 +25,11 @@
   - funding program right now is for applications, dollars to spend, etc.
 - we don't link from GAU Expenditure back to Funding Program
 
+## Report Ideas for the new objects created
+- Total Allocations by Fund (add as a report chart on the Fund Record page)
+- Total Expenditures by Fund (add as a report chart on the Fund Record page)
+- Fund report - What has come in and what has been spent this year
+- Fund spending over time
 
 # Reporting Workbook
 Currently tracking in [Issue #6](https://github.com/SFDO-Community-Sprints/OutboundFunds/issues/6)
