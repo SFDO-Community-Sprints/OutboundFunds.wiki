@@ -25,7 +25,7 @@
   - funding program right now is for applications, dollars to spend, etc.
 - we don't link from GAU Expenditure back to Funding Program
 
-## Afternoon Discussions
+## Afternoon Discussion Items
 - Connection between the fund and the funding program; in the past we have had this discussion and then decided that we don't need it.
 - We need to revisit the historical notes to see why the team had decided not to create this connection.
 - this would address the budget side of things
