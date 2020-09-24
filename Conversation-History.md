@@ -60,14 +60,12 @@ Because we have metadeploy, we could do more of a choose your own adventure. Ask
 - Fund spending over time
 
 ## Should we connect the Fund/GAU and the Funding Program?
-- Connection between the fund and the funding program; in the past we have had this discussion and then decided that we don't need it.
-- historical notes on why we decided against it in the past: https://docs.google.com/document/d/1DOAKViWKydJ_ko2ewp9hUvcdxsKcj-AcM3SbEyDJplA/edit
-   - these notes may have been talking about another use case because they discussed connecting Funding Program to GAU Allocation.
 - Why? This would address the budget side of things by allowing us to connect what is available for a Funding Program to spend.
-- it would have to be a many-to-many junction object
+- In the past we have had this discussion and then decided that we don't need it.
+   - historical notes on why we decided against it in the past: https://docs.google.com/document/d/1DOAKViWKydJ_ko2ewp9hUvcdxsKcj-AcM3SbEyDJplA/edit
+   - these notes may have been talking about another use case because they discussed connecting Funding Program to GAU Allocation.
 - most likely we will add it to both the NPSP extension and then Fund extension packages
-
-- Perhaps, we need a Funding Program Budget object that connects the GAU/Fund to Funding Program
+- Create a Funding Program Budget object that connects the GAU/Fund to Funding Program
    - one GAU/Fund can give Funding Program Budget to multiple Funding Programs.
    - multiple GAU/Funds can give Funding Program Budget to the same Funding Program
 
