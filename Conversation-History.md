@@ -81,3 +81,11 @@ This connects to funding programs:
 - Use helptext and/or description to help the end user understand.
 - Is it better to create the rollup before we release the package?
 - Go-live version would ideally include customizable rollups or a coded rollup. No placeholder, but an actual solution. **Logged as Issue #9.**
+
+- **Why Bother?**
+  - We're building to the lowest common denominator, where installing a package is a big lift and following instructions to create the data model is a lot of work.
+- Adding this data model to metaDEPLOY is now a lot of work.
+
+- **How do we link funding program and fund?**
+  - Junction object, we think - and we could do the same thing with GAU.
+
