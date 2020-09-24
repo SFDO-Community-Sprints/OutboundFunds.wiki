@@ -76,3 +76,8 @@ This connects to funding programs:
 - **We're assuming that they don't currently have a way to pool opps, and that they want to put together funds and then programs.**
   - If people aren't using NPSP or EDA, then we're assuming that they don't have an existing gau replacement "fund" object
 - We're creating a lookup, not Master-Detail, so that they take or leave the allocation part.
+- Report chart -- do we need total allocation and total expenditure to be written out?
+- What's the short-term and long-term? Short term, include those fields so that they don't create their own.
+- Use helptext and/or description to help the end user understand.
+- Is it better to create the rollup before we release the package?
+- Go-live version would ideally include customizable rollups or a coded rollup. No placeholder, but an actual solution. **Logged as Issue #9.**
