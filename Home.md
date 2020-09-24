@@ -11,6 +11,7 @@
 - You need to know how much money you have to give out before you start disbursements
 - It's not a one-to-one (Bob gave a scholarship to Sally). We need to be tracking the path from Donor --> Funding Pool(s)/Program --> Funding Recipient
 - This object would (for now) **only** be about connecting an opportunity to a funding program for MVP -- we're not worrying about campaigns, payments, etc.
+- We're not providing plumbing to assign a fund to a funding program.
 
 ## Design Planning
  - we'll plan to create an opp lookup lookup partially so that it's not a problem later
