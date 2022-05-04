@@ -1,4 +1,4 @@
-# What did we talk about on 9/23?
+# What did we talk about on 9/23/2020?
 EDA Connections - Use cases across higher ed and beyond
 
 ## Funding Models
