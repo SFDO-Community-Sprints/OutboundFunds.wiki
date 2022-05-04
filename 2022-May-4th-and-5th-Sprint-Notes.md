@@ -6,6 +6,7 @@
 * Judy Otto
 * Abby Morrow
 * Cheri Lovell
+* Heath Parks
 
 # Agenda
 Documentation 
