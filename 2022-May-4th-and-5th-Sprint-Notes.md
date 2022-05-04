@@ -50,6 +50,7 @@ Documentation
 
 # Decision to Work on
 1. Matrix/Case Studies of how people are using OFM
-  * Create survey to collect case studies: https://bit.ly/ofmcasestudy 
-  * Drive folder with survey: https://drive.google.com/drive/folders/1IuQ0hq45jIxYQyFq5DPzlx3LF2zXdFkS
+   * Create survey to collect case studies: https://bit.ly/ofmcasestudy 
+   * Create survey to collect issues/solutions: https://bit.ly/ofmissues
+   * Drive folder with survey: https://drive.google.com/drive/folders/1IuQ0hq45jIxYQyFq5DPzlx3LF2zXdFkS
 2. Experience Cloud documentation
